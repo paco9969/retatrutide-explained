@@ -1232,3 +1232,6 @@ textarea {
 @media(max-width:650px) { .journey-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; } .journey-photo-card figcaption { padding:9px 8px; } .journey-photo-card time { font-size:13px; } .journey-photo-card figcaption span { font-size:12px; } }
 
 .journey-stats strong > span { display:inline; margin:0; color:inherit; font:inherit; }
+
+.journey-gallery .journey-latest { grid-column:2; }
+@media(max-width:650px) { .journey-gallery .journey-latest { grid-column:1 / -1; width:calc((100% - 9px) / 2); justify-self:center; } }
