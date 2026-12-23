@@ -1219,3 +1219,14 @@ textarea {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Updated chronological transformation gallery */
+.journey-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.journey-photo-card { min-width:0; margin:0; overflow:hidden; border:1px solid var(--border); border-radius:16px; background:#f6fafb; }
+.journey-photo { aspect-ratio:3/4; width:100%; background-image:var(--photo); background-size:var(--photo-size); background-position:var(--photo-pos); background-repeat:no-repeat; }
+.journey-photo-card figcaption { display:flex; flex-wrap:wrap; flex-direction:column; gap:2px; padding:12px 14px; }
+.journey-photo-card time { color:var(--navy); font-weight:800; font-size:16px; }
+.journey-photo-card figcaption span { color:var(--slate); font-size:13px; }
+.journey-photo-note { margin:14px 8px 0; color:var(--slate); font-size:13px; line-height:1.5; }
+@media(min-width:1101px) { .timeline { grid-template-columns:repeat(7,minmax(0,1fr)); } .timeline article { padding-inline:12px; } }
+@media(max-width:650px) { .journey-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; } .journey-photo-card figcaption { padding:9px 8px; } .journey-photo-card time { font-size:13px; } .journey-photo-card figcaption span { font-size:12px; } }
